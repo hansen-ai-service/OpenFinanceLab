@@ -38,6 +38,9 @@ VENDORS = {
     "other_expense": ["First Valley Bank", ""],
 }
 
+# How many tries each record gets before the generator gives up
+MAX_ATTEMPTS_PER_ROW = 20
+
 # Make sure the categories here match the schema
 assert set(CATEGORIES) == set(CATEGORIES_BY_TYPE["expense"])
 assert set(VENDORS) == set(CATEGORIES_BY_TYPE["expense"])
@@ -45,12 +48,23 @@ assert set(VENDORS) == set(CATEGORIES_BY_TYPE["expense"])
 
 # Code to generate synthetic expense data
 def generate_expenses(n, seed):
+    if n < 1:
+        raise ValueError("The record count must be 1 or more.")
     rng = random.Random(seed)
     names = list(CATEGORIES)
     weights = [CATEGORIES[c][0] for c in names]
     rows, seen = [], set()
 
+    # Stop after a fixed number of attempts, so the loop cannot run forever
+    # if unique records become hard to find
+    attempts, max_attempts = 0, n * MAX_ATTEMPTS_PER_ROW
+
     while len(rows) < n:
+        attempts += 1
+        if attempts > max_attempts:
+            raise RuntimeError(
+                f"Could only generate {len(rows)} of {n} unique expense records "
+                f"after {max_attempts} attempts. Try a smaller --count.")
         category = rng.choices(names, weights=weights)[0]
         _, lo, hi, descriptions = CATEGORIES[category]
         row = {
@@ -73,12 +87,18 @@ def generate_expenses(n, seed):
 
     # sort by date and give IDs such as EXP-000001
     return assign_ids(rows, "expense")
-
+    
+def positive_int(text):
+    """Used for --count: accept whole numbers of 1 or more, reject the rest."""
+    value = int(text)
+    if value < 1:
+        raise argparse.ArgumentTypeError("count must be 1 or more")
+    return value
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description="Generate synthetic expense transactions.")
     parser.add_argument("--seed", type=int, default=42)
-    parser.add_argument("--count", type=int, default=100)
+    parser.add_argument("--count", type=positive_int, default=100)
     parser.add_argument("--out", default="expense_records.csv")
     args = parser.parse_args()
 
