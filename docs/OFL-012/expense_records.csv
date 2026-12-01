@@ -1,0 +1,101 @@
+transaction_id,transaction_date,type,amount,currency,category,description,counterparty,payment_method
+EXP-000001,2024-01-04,expense,190.36,USD,supplies,Office supplies,,check
+EXP-000002,2024-01-20,expense,56.65,USD,supplies,Office supplies,Paper Depot,other
+EXP-000003,2024-01-24,expense,47.53,USD,software,Cloud hosting,CloudNest,card
+EXP-000004,2024-01-31,expense,40.56,USD,other_expense,Bank fees,First Valley Bank,check
+EXP-000005,2024-02-21,expense,262.99,USD,supplies,Office supplies,Paper Depot,bank_transfer
+EXP-000006,2024-02-25,expense,139.11,USD,other_expense,Bank fees,First Valley Bank,
+EXP-000007,2024-03-04,expense,724.11,USD,payroll,Payroll run,Granite Payroll,other
+EXP-000008,2024-03-20,expense,1762.68,USD,rent,Office rent,Summit Properties,bank_transfer
+EXP-000009,2024-04-06,expense,193.71,USD,marketing,Online ads,AdReach,
+EXP-000010,2024-04-16,expense,134.67,USD,supplies,Office supplies,Paper Depot,
+EXP-000011,2024-04-20,expense,72.24,USD,utilities,Internet service,Valley Power,
+EXP-000012,2024-04-30,expense,700.07,USD,payroll,Payroll run,Granite Payroll,cash
+EXP-000013,2024-05-04,expense,112.76,USD,other_expense,Bank fees,First Valley Bank,other
+EXP-000014,2024-05-10,expense,554.32,USD,marketing,Newsletter tool,MailBridge,other
+EXP-000015,2024-05-20,expense,90.04,USD,other_expense,Misc expense,,bank_transfer
+EXP-000016,2024-05-22,expense,25.01,USD,software,Project tool license,CloudNest,card
+EXP-000017,2024-05-26,expense,66.07,USD,software,Project tool license,Notion,check
+EXP-000018,2024-05-29,expense,169.23,USD,supplies,Office supplies,Paper Depot,
+EXP-000019,2024-06-03,expense,185.20,USD,utilities,Internet service,Beehive Telecom,
+EXP-000020,2024-06-10,expense,38.06,USD,software,Cloud hosting,Notion,other
+EXP-000021,2024-06-16,expense,157.37,USD,supplies,Office supplies,,bank_transfer
+EXP-000022,2024-07-23,expense,146.02,USD,marketing,Online ads,MailBridge,bank_transfer
+EXP-000023,2024-07-25,expense,164.55,USD,utilities,Electricity,Valley Power,
+EXP-000024,2024-07-28,expense,1643.48,USD,rent,Office rent,Summit Properties,card
+EXP-000025,2024-07-29,expense,135.89,USD,supplies,Office supplies,Paper Depot,bank_transfer
+EXP-000026,2024-08-05,expense,244.89,USD,utilities,Electricity,Beehive Telecom,bank_transfer
+EXP-000027,2024-08-06,expense,275.07,USD,supplies,Office supplies,Paper Depot,bank_transfer
+EXP-000028,2024-08-11,expense,91.47,USD,software,Project tool license,Notion,other
+EXP-000029,2024-08-24,expense,136.22,USD,other_expense,Bank fees,,card
+EXP-000030,2024-09-15,expense,1510.35,USD,rent,Office rent,Summit Properties,check
+EXP-000031,2024-09-17,expense,72.86,USD,software,Cloud hosting,CloudNest,
+EXP-000032,2024-09-19,expense,195.74,USD,utilities,Internet service,Valley Power,other
+EXP-000033,2024-09-24,expense,95.83,USD,software,Project tool license,CloudNest,other
+EXP-000034,2024-10-02,expense,1373.32,USD,rent,Office rent,Summit Properties,
+EXP-000035,2024-10-28,expense,48.00,USD,utilities,Internet service,Beehive Telecom,check
+EXP-000036,2024-11-18,expense,124.55,USD,marketing,Online ads,AdReach,card
+EXP-000037,2024-11-19,expense,158.67,USD,software,Project tool license,CloudNest,other
+EXP-000038,2024-11-22,expense,178.48,USD,utilities,Electricity,Valley Power,bank_transfer
+EXP-000039,2024-11-26,expense,186.74,USD,software,Project tool license,CloudNest,check
+EXP-000040,2024-11-29,expense,161.30,USD,utilities,Electricity,Beehive Telecom,
+EXP-000041,2024-12-22,expense,221.69,USD,supplies,Office supplies,,other
+EXP-000042,2024-12-28,expense,175.10,USD,utilities,Internet service,Beehive Telecom,
+EXP-000043,2025-01-30,expense,922.27,USD,payroll,Payroll run,Granite Payroll,card
+EXP-000044,2025-03-13,expense,575.65,USD,marketing,Online ads,AdReach,check
+EXP-000045,2025-03-23,expense,704.95,USD,payroll,Payroll run,Granite Payroll,
+EXP-000046,2025-03-25,expense,116.26,USD,software,Project tool license,Notion,card
+EXP-000047,2025-03-27,expense,179.98,USD,supplies,Office supplies,,check
+EXP-000048,2025-04-26,expense,152.30,USD,supplies,Office supplies,Paper Depot,other
+EXP-000049,2025-05-02,expense,765.00,USD,payroll,Payroll run,Granite Payroll,other
+EXP-000050,2025-05-04,expense,409.92,USD,marketing,Newsletter tool,AdReach,
+EXP-000051,2025-06-18,expense,1317.02,USD,rent,Office rent,Summit Properties,card
+EXP-000052,2025-06-24,expense,185.61,USD,supplies,Office supplies,,card
+EXP-000053,2025-06-26,expense,233.01,USD,marketing,Online ads,MailBridge,
+EXP-000054,2025-07-10,expense,120.05,USD,software,Cloud hosting,Notion,bank_transfer
+EXP-000055,2025-07-11,expense,419.30,USD,marketing,Online ads,MailBridge,bank_transfer
+EXP-000056,2025-07-25,expense,125.06,USD,other_expense,Misc expense,,card
+EXP-000057,2025-09-06,expense,169.82,USD,supplies,Office supplies,Paper Depot,card
+EXP-000058,2025-09-11,expense,743.29,USD,marketing,Online ads,MailBridge,
+EXP-000059,2025-09-14,expense,134.01,USD,utilities,Internet service,Valley Power,other
+EXP-000060,2025-09-25,expense,143.82,USD,other_expense,Misc expense,,
+EXP-000061,2025-10-05,expense,98.21,USD,supplies,Office supplies,,bank_transfer
+EXP-000062,2025-10-06,expense,109.67,USD,utilities,Electricity,Valley Power,
+EXP-000063,2025-10-21,expense,172.36,USD,supplies,Office supplies,,
+EXP-000064,2025-11-07,expense,1216.78,USD,payroll,Payroll run,Granite Payroll,
+EXP-000065,2025-11-08,expense,761.21,USD,marketing,Newsletter tool,MailBridge,card
+EXP-000066,2025-11-17,expense,50.60,USD,supplies,Office supplies,,bank_transfer
+EXP-000067,2025-11-20,expense,43.49,USD,software,Project tool license,CloudNest,card
+EXP-000068,2025-11-23,expense,16.89,USD,software,Project tool license,Notion,card
+EXP-000069,2025-12-05,expense,96.67,USD,software,Project tool license,CloudNest,other
+EXP-000070,2025-12-08,expense,258.72,USD,supplies,Office supplies,,other
+EXP-000071,2025-12-21,expense,791.39,USD,payroll,Payroll run,Granite Payroll,other
+EXP-000072,2026-01-13,expense,1490.08,USD,payroll,Payroll run,Granite Payroll,card
+EXP-000073,2026-01-16,expense,1443.49,USD,payroll,Payroll run,Granite Payroll,bank_transfer
+EXP-000074,2026-01-26,expense,1163.50,USD,payroll,Payroll run,Granite Payroll,bank_transfer
+EXP-000075,2026-02-03,expense,153.55,USD,other_expense,Misc expense,First Valley Bank,bank_transfer
+EXP-000076,2026-02-14,expense,1251.64,USD,rent,Office rent,Summit Properties,other
+EXP-000077,2026-02-23,expense,1654.78,USD,rent,Office rent,Summit Properties,card
+EXP-000078,2026-03-07,expense,490.57,USD,marketing,Newsletter tool,AdReach,check
+EXP-000079,2026-03-10,expense,747.60,USD,payroll,Payroll run,Granite Payroll,check
+EXP-000080,2026-03-28,expense,138.61,USD,supplies,Office supplies,Paper Depot,other
+EXP-000081,2026-04-01,expense,127.73,USD,utilities,Internet service,Beehive Telecom,other
+EXP-000082,2026-04-23,expense,91.31,USD,other_expense,Misc expense,First Valley Bank,
+EXP-000083,2026-05-09,expense,92.23,USD,supplies,Office supplies,,card
+EXP-000084,2026-05-10,expense,137.62,USD,software,Project tool license,CloudNest,check
+EXP-000085,2026-05-13,expense,122.66,USD,utilities,Internet service,Valley Power,card
+EXP-000086,2026-05-14,expense,290.50,USD,marketing,Newsletter tool,MailBridge,bank_transfer
+EXP-000087,2026-05-16,expense,109.40,USD,utilities,Internet service,Valley Power,check
+EXP-000088,2026-05-17,expense,1487.04,USD,payroll,Payroll run,Granite Payroll,card
+EXP-000089,2026-06-01,expense,864.38,USD,payroll,Payroll run,Granite Payroll,check
+EXP-000090,2026-07-10,expense,124.93,USD,utilities,Internet service,Valley Power,other
+EXP-000091,2026-07-20,expense,117.10,USD,software,Cloud hosting,CloudNest,cash
+EXP-000092,2026-07-31,expense,154.57,USD,utilities,Electricity,Beehive Telecom,bank_transfer
+EXP-000093,2026-08-03,expense,288.19,USD,marketing,Online ads,MailBridge,check
+EXP-000094,2026-08-09,expense,56.45,USD,utilities,Internet service,Beehive Telecom,check
+EXP-000095,2026-08-09,expense,1637.50,USD,rent,Office rent,Summit Properties,other
+EXP-000096,2026-08-26,expense,1359.25,USD,rent,Office rent,Summit Properties,bank_transfer
+EXP-000097,2026-08-27,expense,65.60,USD,software,Project tool license,CloudNest,other
+EXP-000098,2026-09-23,expense,70.72,USD,supplies,Office supplies,,bank_transfer
+EXP-000099,2026-10-09,expense,150.95,USD,supplies,Office supplies,Paper Depot,
+EXP-000100,2026-10-30,expense,179.83,USD,utilities,Electricity,Beehive Telecom,
