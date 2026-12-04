@@ -4,7 +4,7 @@ Related task: OFL-017
 
 ## 1. Purpose
 
-The transaction data in OpenFinanceLab is **synthetic**. Scripts generate it for a **fictional small business**. No record comes from a real company, customer, or bank account, and every name in the data is made up.
+The transaction data in OpenFinanceLab is synthetic. Scripts generate it for a fictional small business. No record comes from a real company, customer, or bank account, and every name in the data is made up.
 
 The data is for development, demonstrations, and automated tests. Results from it show whether the platform works correctly. They do not show how a real business performs.
 
@@ -18,17 +18,17 @@ All scripts follow the transaction schema in docs/transaction-schema.md (OFL-009
 
 ## 3. Main assumptions
 
-1. **Business:** a small company that sells products, services, and subscriptions and pays for staff, rent, software, and supplies. Customers, inventory, loans, and taxes are not modeled.
-2. **Time period:** 2024-01-01 to 2026-10-31 by default, the same for revenue and expenses. The range is fixed in the code, so the same seed always gives the same output. OFL-013 makes it configurable.
-3. **Currency and amounts:** USD only. Amounts are positive with two decimal places, and the type field says whether a record is revenue or an expense.
-4. **IDs:** REV-000001 and EXP-000001 style, numbered in date order for each type.
-5. **Empty fields:** some counterparty and payment_method values are empty on purpose, because the schema treats them as optional.
+1. Business: a small company that sells products, services, and subscriptions and pays for staff, rent, software, and supplies. Customers, inventory, loans, and taxes are not modeled.
+2. Time period: 2024-01-01 to 2026-10-31 by default, the same for revenue and expenses. The range is fixed in the code, so the same seed always gives the same output. OFL-013 makes it configurable.
+3. Currency and amounts: USD only. Amounts are positive with two decimal places, and the type field says whether a record is revenue or an expense.
+4. IDs: REV-000001 and EXP-000001 style, numbered in date order for each type.
+5. Empty fields: some counterparty and payment_method values are empty on purpose, because the schema treats them as optional.
 
 ## 4. Categories
 
 A category is chosen by weighted random choice (a higher weight means more often). The amount is then picked at random within the category's range, with every value equally likely.
 
-**Revenue**
+Revenue
 
 | Category | Weight | Range (USD) |
 |----------|--------|-------------|
@@ -37,7 +37,7 @@ A category is chosen by weighted random choice (a higher weight means more often
 | subscriptions | 30 | 19 to 199 |
 | other_revenue | 10 | 20 to 500 |
 
-**Expenses**
+Expenses
 
 | Category | Weight | Range (USD) |
 |----------|--------|-------------|
