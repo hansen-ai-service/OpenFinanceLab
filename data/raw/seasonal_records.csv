@@ -1,0 +1,601 @@
+transaction_id,transaction_date,type,amount,currency,category,description,counterparty,payment_method
+REV-000001,2024-01-02,revenue,407.63,USD,other_revenue,Referral bonus,Northwind Co,bank_transfer
+EXP-000001,2024-01-10,expense,1517.01,USD,rent,Office rent,Summit Properties,bank_transfer
+EXP-000002,2024-01-14,expense,100.13,USD,software,Project tool license,Notion,bank_transfer
+EXP-000003,2024-01-19,expense,65.37,USD,utilities,Electricity,Beehive Telecom,bank_transfer
+EXP-000004,2024-01-21,expense,102.68,USD,software,Cloud hosting,Notion,bank_transfer
+EXP-000005,2024-01-23,expense,1401.13,USD,rent,Office rent,Summit Properties,other
+REV-000002,2024-01-23,revenue,1302.68,USD,product_sales,Accessory order,Maple Retail,bank_transfer
+EXP-000006,2024-01-25,expense,135.91,USD,software,Project tool license,CloudNest,bank_transfer
+EXP-000007,2024-01-27,expense,446.67,USD,marketing,Online ads,AdReach,cash
+REV-000003,2024-01-29,revenue,537.20,USD,product_sales,Bulk order,,check
+EXP-000008,2024-01-30,expense,185.14,USD,software,Project tool license,Notion,bank_transfer
+EXP-000009,2024-01-31,expense,154.12,USD,supplies,Office supplies,Paper Depot,cash
+REV-000004,2024-02-04,revenue,2695.51,USD,services,Website build,Lakeview Dental,other
+EXP-000010,2024-02-06,expense,198.82,USD,software,Cloud hosting,Notion,card
+EXP-000011,2024-02-07,expense,104.54,USD,utilities,Electricity,Valley Power,check
+REV-000005,2024-02-07,revenue,2437.52,USD,services,Training session,Brightside LLC,other
+REV-000006,2024-02-07,revenue,2817.13,USD,services,Training session,Redwood Studio,
+EXP-000012,2024-02-12,expense,942.66,USD,payroll,Payroll run,Granite Payroll,card
+EXP-000013,2024-02-12,expense,177.29,USD,software,Cloud hosting,Notion,cash
+EXP-000014,2024-02-15,expense,1590.39,USD,rent,Office rent,Summit Properties,
+REV-000007,2024-02-16,revenue,2110.25,USD,product_sales,Bulk order,Maple Retail,bank_transfer
+REV-000008,2024-02-19,revenue,2627.48,USD,services,Consulting invoice,Redwood Studio,other
+EXP-000015,2024-02-26,expense,381.61,USD,marketing,Newsletter tool,AdReach,cash
+REV-000009,2024-02-26,revenue,408.26,USD,product_sales,Accessory order,Northwind Co,bank_transfer
+REV-000010,2024-02-26,revenue,1508.45,USD,services,Consulting invoice,Cedar Supply,other
+REV-000011,2024-02-27,revenue,114.97,USD,subscriptions,Monthly plan,Cedar Supply,bank_transfer
+EXP-000016,2024-03-02,expense,1416.41,USD,payroll,Payroll run,Granite Payroll,card
+REV-000012,2024-03-02,revenue,3258.65,USD,services,Training session,Northwind Co,card
+REV-000013,2024-03-03,revenue,437.04,USD,product_sales,Starter kit order,,check
+REV-000014,2024-03-05,revenue,1733.81,USD,services,Training session,Redwood Studio,card
+EXP-000017,2024-03-06,expense,111.15,USD,utilities,Internet service,Valley Power,bank_transfer
+EXP-000018,2024-03-07,expense,77.20,USD,utilities,Electricity,Beehive Telecom,other
+EXP-000019,2024-03-09,expense,71.97,USD,utilities,Electricity,Valley Power,card
+REV-000015,2024-03-10,revenue,88.73,USD,subscriptions,Annual plan,Maple Retail,card
+REV-000016,2024-03-10,revenue,46.41,USD,subscriptions,Premium plan,Northwind Co,check
+EXP-000020,2024-03-11,expense,95.66,USD,software,Cloud hosting,CloudNest,
+EXP-000021,2024-03-12,expense,743.75,USD,marketing,Online ads,MailBridge,card
+REV-000017,2024-03-12,revenue,1849.70,USD,product_sales,Starter kit order,Lakeview Dental,bank_transfer
+REV-000018,2024-03-12,revenue,251.88,USD,other_revenue,Interest income,Acme Corp,bank_transfer
+EXP-000022,2024-03-13,expense,150.08,USD,software,Cloud hosting,Notion,bank_transfer
+EXP-000023,2024-03-14,expense,240.85,USD,utilities,Electricity,Beehive Telecom,card
+REV-000019,2024-03-14,revenue,2376.18,USD,product_sales,Starter kit order,Maple Retail,card
+REV-000020,2024-03-15,revenue,26.41,USD,other_revenue,Interest income,Maple Retail,cash
+EXP-000024,2024-03-16,expense,59.73,USD,utilities,Internet service,Beehive Telecom,
+EXP-000025,2024-03-20,expense,11.83,USD,software,Cloud hosting,CloudNest,bank_transfer
+REV-000021,2024-03-22,revenue,2053.99,USD,services,Training session,Northwind Co,
+REV-000022,2024-03-24,revenue,2591.43,USD,services,Consulting invoice,Cedar Supply,cash
+REV-000023,2024-03-25,revenue,1016.23,USD,services,Website build,Northwind Co,cash
+REV-000024,2024-03-27,revenue,2666.62,USD,services,Training session,Brightside LLC,bank_transfer
+EXP-000026,2024-03-28,expense,188.91,USD,other_expense,Misc expense,First Valley Bank,other
+REV-000025,2024-03-29,revenue,84.86,USD,subscriptions,Premium plan,,other
+EXP-000027,2024-03-30,expense,129.48,USD,utilities,Internet service,Valley Power,bank_transfer
+EXP-000028,2024-03-31,expense,182.78,USD,software,Cloud hosting,CloudNest,
+EXP-000029,2024-03-31,expense,247.40,USD,supplies,Office supplies,,check
+EXP-000030,2024-03-31,expense,409.08,USD,marketing,Newsletter tool,AdReach,card
+EXP-000031,2024-04-13,expense,786.52,USD,marketing,Newsletter tool,MailBridge,cash
+EXP-000032,2024-04-13,expense,74.80,USD,utilities,Internet service,Beehive Telecom,
+EXP-000033,2024-04-14,expense,109.27,USD,utilities,Electricity,Valley Power,bank_transfer
+REV-000026,2024-04-16,revenue,176.05,USD,subscriptions,Premium plan,Northwind Co,
+REV-000027,2024-04-17,revenue,450.80,USD,other_revenue,Interest income,Acme Corp,cash
+EXP-000034,2024-04-22,expense,77.75,USD,other_expense,Misc expense,,other
+EXP-000035,2024-04-22,expense,135.36,USD,supplies,Office supplies,,card
+EXP-000036,2024-04-24,expense,44.17,USD,supplies,Office supplies,,cash
+REV-000028,2024-04-24,revenue,2561.54,USD,services,Training session,Acme Corp,card
+REV-000029,2024-04-27,revenue,184.00,USD,product_sales,Starter kit order,,cash
+EXP-000037,2024-05-01,expense,173.23,USD,software,Cloud hosting,CloudNest,other
+EXP-000038,2024-05-02,expense,140.45,USD,supplies,Office supplies,Paper Depot,check
+REV-000030,2024-05-05,revenue,267.21,USD,product_sales,Accessory order,Cedar Supply,cash
+EXP-000039,2024-05-08,expense,92.00,USD,utilities,Internet service,Valley Power,bank_transfer
+EXP-000040,2024-05-08,expense,55.13,USD,utilities,Internet service,Beehive Telecom,bank_transfer
+EXP-000041,2024-05-09,expense,108.83,USD,software,Cloud hosting,CloudNest,cash
+EXP-000042,2024-05-09,expense,1144.90,USD,payroll,Payroll run,Granite Payroll,cash
+EXP-000043,2024-05-11,expense,378.23,USD,marketing,Online ads,MailBridge,check
+REV-000031,2024-05-15,revenue,2143.11,USD,product_sales,Bulk order,,check
+EXP-000044,2024-05-19,expense,148.70,USD,software,Project tool license,Notion,check
+EXP-000045,2024-05-20,expense,626.38,USD,payroll,Payroll run,Granite Payroll,cash
+EXP-000046,2024-05-22,expense,1273.89,USD,rent,Office rent,Summit Properties,
+EXP-000047,2024-05-22,expense,37.77,USD,software,Project tool license,CloudNest,other
+REV-000032,2024-05-23,revenue,95.40,USD,subscriptions,Premium plan,Northwind Co,card
+REV-000033,2024-05-24,revenue,879.72,USD,services,Website build,Cedar Supply,cash
+REV-000034,2024-05-29,revenue,4432.52,USD,services,Training session,,card
+EXP-000048,2024-05-30,expense,153.75,USD,utilities,Electricity,Valley Power,bank_transfer
+EXP-000049,2024-06-01,expense,505.04,USD,marketing,Newsletter tool,MailBridge,card
+REV-000035,2024-06-02,revenue,1522.15,USD,services,Website build,Redwood Studio,card
+REV-000036,2024-06-02,revenue,176.91,USD,subscriptions,Monthly plan,Acme Corp,bank_transfer
+REV-000037,2024-06-03,revenue,2575.60,USD,services,Training session,Lakeview Dental,other
+REV-000038,2024-06-05,revenue,1612.68,USD,product_sales,Bulk order,Acme Corp,card
+EXP-000050,2024-06-07,expense,129.94,USD,other_expense,Bank fees,First Valley Bank,check
+REV-000039,2024-06-07,revenue,21.99,USD,subscriptions,Premium plan,Redwood Studio,card
+EXP-000051,2024-06-08,expense,141.40,USD,marketing,Newsletter tool,MailBridge,other
+EXP-000052,2024-06-08,expense,79.58,USD,marketing,Online ads,MailBridge,bank_transfer
+REV-000040,2024-06-08,revenue,2140.34,USD,product_sales,Starter kit order,,card
+EXP-000053,2024-06-13,expense,1236.74,USD,payroll,Payroll run,Granite Payroll,check
+EXP-000054,2024-06-13,expense,530.59,USD,marketing,Online ads,AdReach,cash
+EXP-000055,2024-06-16,expense,101.01,USD,utilities,Electricity,Valley Power,cash
+EXP-000056,2024-06-16,expense,1651.25,USD,rent,Office rent,Summit Properties,check
+REV-000041,2024-06-16,revenue,3990.81,USD,services,Training session,Acme Corp,
+EXP-000057,2024-06-20,expense,1329.30,USD,rent,Office rent,Summit Properties,check
+REV-000042,2024-06-21,revenue,160.17,USD,subscriptions,Annual plan,Redwood Studio,bank_transfer
+EXP-000058,2024-06-22,expense,107.62,USD,marketing,Online ads,AdReach,card
+EXP-000059,2024-06-24,expense,56.24,USD,marketing,Online ads,AdReach,check
+EXP-000060,2024-06-26,expense,80.80,USD,software,Cloud hosting,Notion,check
+EXP-000061,2024-06-27,expense,1247.93,USD,payroll,Payroll run,Granite Payroll,check
+REV-000043,2024-06-27,revenue,1182.26,USD,product_sales,Starter kit order,Cedar Supply,
+REV-000044,2024-06-28,revenue,39.80,USD,subscriptions,Monthly plan,Redwood Studio,
+REV-000045,2024-06-29,revenue,2106.13,USD,product_sales,Accessory order,Maple Retail,card
+EXP-000062,2024-06-30,expense,87.57,USD,software,Cloud hosting,CloudNest,bank_transfer
+REV-000046,2024-06-30,revenue,4413.55,USD,services,Consulting invoice,,other
+EXP-000063,2024-07-01,expense,1510.97,USD,rent,Office rent,Summit Properties,cash
+EXP-000064,2024-07-03,expense,57.67,USD,software,Cloud hosting,Notion,card
+EXP-000065,2024-07-03,expense,363.59,USD,marketing,Newsletter tool,MailBridge,
+EXP-000066,2024-07-05,expense,164.88,USD,utilities,Electricity,Valley Power,check
+EXP-000067,2024-07-05,expense,47.44,USD,utilities,Electricity,Valley Power,other
+REV-000047,2024-07-06,revenue,72.86,USD,subscriptions,Annual plan,Redwood Studio,cash
+REV-000048,2024-07-09,revenue,86.00,USD,other_revenue,Refund received,Brightside LLC,card
+EXP-000068,2024-07-11,expense,120.42,USD,software,Cloud hosting,Notion,
+EXP-000069,2024-07-12,expense,143.91,USD,software,Cloud hosting,CloudNest,cash
+EXP-000070,2024-07-13,expense,29.71,USD,software,Cloud hosting,CloudNest,other
+REV-000049,2024-07-15,revenue,2098.58,USD,services,Consulting invoice,Brightside LLC,card
+EXP-000071,2024-07-16,expense,97.75,USD,marketing,Online ads,MailBridge,check
+EXP-000072,2024-07-21,expense,215.36,USD,supplies,Office supplies,Paper Depot,
+EXP-000073,2024-07-27,expense,102.37,USD,software,Cloud hosting,Notion,cash
+REV-000050,2024-07-27,revenue,95.20,USD,subscriptions,Premium plan,Northwind Co,other
+REV-000051,2024-07-31,revenue,168.13,USD,subscriptions,Premium plan,Northwind Co,cash
+EXP-000074,2024-08-04,expense,195.39,USD,marketing,Online ads,AdReach,
+EXP-000075,2024-08-05,expense,1342.81,USD,payroll,Payroll run,Granite Payroll,cash
+EXP-000076,2024-08-06,expense,14.69,USD,software,Project tool license,CloudNest,bank_transfer
+REV-000052,2024-08-06,revenue,1260.13,USD,product_sales,Starter kit order,Acme Corp,cash
+REV-000053,2024-08-14,revenue,2405.53,USD,product_sales,Starter kit order,Cedar Supply,other
+REV-000054,2024-08-17,revenue,169.93,USD,subscriptions,Premium plan,Brightside LLC,card
+EXP-000077,2024-08-18,expense,43.43,USD,utilities,Electricity,Beehive Telecom,
+REV-000055,2024-08-18,revenue,728.63,USD,product_sales,Starter kit order,Redwood Studio,card
+EXP-000078,2024-08-19,expense,1588.38,USD,rent,Office rent,Summit Properties,
+EXP-000079,2024-08-20,expense,175.87,USD,software,Project tool license,Notion,bank_transfer
+EXP-000080,2024-08-29,expense,182.71,USD,software,Cloud hosting,Notion,check
+EXP-000081,2024-08-31,expense,20.22,USD,software,Cloud hosting,Notion,cash
+REV-000056,2024-09-05,revenue,1348.75,USD,product_sales,Accessory order,Northwind Co,check
+REV-000057,2024-09-05,revenue,1753.42,USD,product_sales,Accessory order,Redwood Studio,check
+EXP-000082,2024-09-06,expense,84.78,USD,software,Cloud hosting,CloudNest,cash
+REV-000058,2024-09-06,revenue,456.55,USD,services,Training session,Maple Retail,cash
+REV-000059,2024-09-07,revenue,3506.42,USD,services,Consulting invoice,Redwood Studio,cash
+REV-000060,2024-09-08,revenue,48.59,USD,subscriptions,Premium plan,Northwind Co,
+EXP-000083,2024-09-10,expense,128.16,USD,software,Project tool license,CloudNest,cash
+EXP-000084,2024-09-10,expense,163.44,USD,software,Project tool license,Notion,cash
+EXP-000085,2024-09-11,expense,95.56,USD,software,Cloud hosting,Notion,card
+EXP-000086,2024-09-14,expense,77.31,USD,software,Project tool license,CloudNest,cash
+REV-000061,2024-09-16,revenue,4646.65,USD,services,Website build,Northwind Co,
+EXP-000087,2024-09-19,expense,184.93,USD,utilities,Electricity,Beehive Telecom,check
+EXP-000088,2024-09-20,expense,55.12,USD,software,Cloud hosting,Notion,check
+REV-000062,2024-09-20,revenue,4474.13,USD,services,Website build,Redwood Studio,bank_transfer
+REV-000063,2024-09-21,revenue,2394.33,USD,product_sales,Accessory order,,bank_transfer
+REV-000064,2024-09-21,revenue,1554.61,USD,services,Website build,Redwood Studio,
+REV-000065,2024-09-22,revenue,101.43,USD,product_sales,Accessory order,Northwind Co,card
+EXP-000089,2024-09-25,expense,132.52,USD,software,Project tool license,CloudNest,check
+EXP-000090,2024-09-26,expense,15.70,USD,other_expense,Bank fees,First Valley Bank,cash
+REV-000066,2024-09-27,revenue,1314.47,USD,product_sales,Starter kit order,Redwood Studio,cash
+REV-000067,2024-09-27,revenue,501.40,USD,services,Consulting invoice,Maple Retail,
+REV-000068,2024-09-28,revenue,549.25,USD,product_sales,Accessory order,,
+EXP-000091,2024-10-09,expense,1728.43,USD,rent,Office rent,Summit Properties,cash
+REV-000069,2024-10-11,revenue,581.21,USD,product_sales,Accessory order,Acme Corp,
+EXP-000092,2024-10-13,expense,118.63,USD,other_expense,Misc expense,First Valley Bank,
+REV-000070,2024-10-13,revenue,128.92,USD,subscriptions,Annual plan,Northwind Co,bank_transfer
+REV-000071,2024-10-14,revenue,2036.20,USD,services,Consulting invoice,Acme Corp,other
+REV-000072,2024-10-15,revenue,205.13,USD,subscriptions,Annual plan,Acme Corp,
+EXP-000093,2024-10-16,expense,167.43,USD,utilities,Internet service,Valley Power,bank_transfer
+EXP-000094,2024-10-16,expense,1746.00,USD,rent,Office rent,Summit Properties,other
+EXP-000095,2024-10-16,expense,590.38,USD,marketing,Newsletter tool,MailBridge,bank_transfer
+EXP-000096,2024-10-18,expense,582.88,USD,marketing,Online ads,MailBridge,bank_transfer
+REV-000073,2024-10-20,revenue,45.58,USD,subscriptions,Annual plan,Maple Retail,bank_transfer
+REV-000074,2024-10-21,revenue,1244.78,USD,services,Website build,Brightside LLC,other
+REV-000075,2024-10-22,revenue,801.54,USD,services,Training session,Northwind Co,cash
+EXP-000097,2024-10-25,expense,419.15,USD,payroll,Payroll run,Granite Payroll,bank_transfer
+REV-000076,2024-10-25,revenue,161.43,USD,subscriptions,Premium plan,Maple Retail,bank_transfer
+REV-000077,2024-10-26,revenue,101.45,USD,subscriptions,Monthly plan,Brightside LLC,cash
+REV-000078,2024-10-26,revenue,1064.86,USD,product_sales,Accessory order,Northwind Co,card
+REV-000079,2024-10-31,revenue,1494.36,USD,product_sales,Starter kit order,,
+REV-000080,2024-11-02,revenue,493.55,USD,product_sales,Accessory order,Cedar Supply,bank_transfer
+EXP-000098,2024-11-04,expense,1630.13,USD,rent,Office rent,Summit Properties,other
+EXP-000099,2024-11-08,expense,184.70,USD,utilities,Internet service,Valley Power,cash
+EXP-000100,2024-11-12,expense,20.49,USD,software,Cloud hosting,Notion,other
+REV-000081,2024-11-14,revenue,202.87,USD,product_sales,Starter kit order,Lakeview Dental,other
+EXP-000101,2024-11-15,expense,199.51,USD,software,Cloud hosting,CloudNest,
+REV-000082,2024-11-16,revenue,3921.82,USD,services,Website build,Northwind Co,check
+REV-000083,2024-11-17,revenue,399.13,USD,product_sales,Accessory order,Cedar Supply,other
+REV-000084,2024-11-19,revenue,3907.02,USD,services,Website build,Acme Corp,cash
+REV-000085,2024-11-20,revenue,1123.35,USD,services,Training session,Acme Corp,cash
+EXP-000102,2024-11-21,expense,782.92,USD,marketing,Online ads,MailBridge,card
+REV-000086,2024-11-22,revenue,124.04,USD,subscriptions,Monthly plan,Redwood Studio,cash
+EXP-000103,2024-11-23,expense,59.12,USD,software,Project tool license,CloudNest,card
+EXP-000104,2024-11-25,expense,88.68,USD,software,Project tool license,CloudNest,check
+REV-000087,2024-11-28,revenue,1562.36,USD,product_sales,Bulk order,Maple Retail,card
+EXP-000105,2024-11-29,expense,562.97,USD,payroll,Payroll run,Granite Payroll,
+REV-000088,2024-11-29,revenue,328.66,USD,other_revenue,Refund received,Lakeview Dental,other
+REV-000089,2024-11-29,revenue,201.18,USD,subscriptions,Annual plan,Acme Corp,check
+EXP-000106,2024-12-02,expense,826.57,USD,payroll,Payroll run,Granite Payroll,cash
+REV-000090,2024-12-04,revenue,1582.14,USD,product_sales,Starter kit order,Maple Retail,bank_transfer
+EXP-000107,2024-12-05,expense,50.32,USD,software,Project tool license,CloudNest,check
+EXP-000108,2024-12-08,expense,54.24,USD,software,Project tool license,CloudNest,cash
+EXP-000109,2024-12-10,expense,52.64,USD,marketing,Online ads,MailBridge,cash
+REV-000091,2024-12-10,revenue,2286.94,USD,product_sales,Starter kit order,,cash
+REV-000092,2024-12-10,revenue,754.25,USD,services,Website build,Northwind Co,card
+EXP-000110,2024-12-13,expense,122.35,USD,supplies,Office supplies,,check
+REV-000093,2024-12-13,revenue,344.12,USD,other_revenue,Referral bonus,Northwind Co,other
+EXP-000111,2024-12-17,expense,91.04,USD,software,Project tool license,Notion,cash
+EXP-000112,2024-12-18,expense,107.42,USD,utilities,Electricity,Valley Power,card
+REV-000094,2024-12-19,revenue,78.61,USD,subscriptions,Premium plan,Northwind Co,check
+REV-000095,2024-12-19,revenue,1128.53,USD,product_sales,Bulk order,Northwind Co,cash
+REV-000096,2024-12-19,revenue,2821.07,USD,product_sales,Accessory order,Maple Retail,check
+REV-000097,2024-12-20,revenue,117.14,USD,subscriptions,Annual plan,,
+REV-000098,2024-12-21,revenue,2859.18,USD,product_sales,Starter kit order,Northwind Co,card
+REV-000099,2024-12-21,revenue,1412.27,USD,services,Website build,Cedar Supply,cash
+REV-000100,2024-12-22,revenue,966.10,USD,product_sales,Starter kit order,Northwind Co,card
+EXP-000113,2024-12-28,expense,691.09,USD,payroll,Payroll run,Granite Payroll,check
+EXP-000114,2024-12-28,expense,65.23,USD,utilities,Internet service,Valley Power,cash
+REV-000101,2024-12-29,revenue,38.69,USD,other_revenue,Refund received,Redwood Studio,cash
+EXP-000115,2024-12-30,expense,207.77,USD,other_expense,Misc expense,,other
+EXP-000116,2025-01-03,expense,458.97,USD,marketing,Online ads,AdReach,check
+REV-000102,2025-01-04,revenue,26.09,USD,subscriptions,Annual plan,Acme Corp,other
+EXP-000117,2025-01-09,expense,510.97,USD,payroll,Payroll run,Granite Payroll,bank_transfer
+EXP-000118,2025-01-10,expense,523.60,USD,marketing,Online ads,AdReach,
+REV-000103,2025-01-10,revenue,312.29,USD,product_sales,Accessory order,Redwood Studio,card
+EXP-000119,2025-01-15,expense,270.45,USD,supplies,Office supplies,,card
+REV-000104,2025-01-18,revenue,62.86,USD,subscriptions,Annual plan,Brightside LLC,other
+REV-000105,2025-01-19,revenue,335.70,USD,product_sales,Starter kit order,Brightside LLC,check
+REV-000106,2025-01-19,revenue,1887.41,USD,product_sales,Bulk order,,cash
+EXP-000120,2025-01-22,expense,245.52,USD,supplies,Office supplies,,card
+REV-000107,2025-01-27,revenue,74.66,USD,subscriptions,Annual plan,Brightside LLC,bank_transfer
+EXP-000121,2025-01-28,expense,1710.82,USD,rent,Office rent,Summit Properties,cash
+EXP-000122,2025-02-01,expense,773.41,USD,marketing,Newsletter tool,MailBridge,cash
+REV-000108,2025-02-03,revenue,163.11,USD,subscriptions,Annual plan,,bank_transfer
+REV-000109,2025-02-03,revenue,1462.27,USD,product_sales,Accessory order,,
+REV-000110,2025-02-04,revenue,171.92,USD,product_sales,Accessory order,Brightside LLC,bank_transfer
+REV-000111,2025-02-08,revenue,193.64,USD,product_sales,Starter kit order,Brightside LLC,bank_transfer
+REV-000112,2025-02-11,revenue,980.97,USD,product_sales,Bulk order,Acme Corp,check
+EXP-000123,2025-02-13,expense,17.50,USD,other_expense,Bank fees,,card
+REV-000113,2025-02-14,revenue,740.31,USD,product_sales,Bulk order,Northwind Co,check
+REV-000114,2025-02-20,revenue,461.82,USD,other_revenue,Refund received,Redwood Studio,other
+EXP-000124,2025-02-21,expense,192.45,USD,other_expense,Bank fees,,bank_transfer
+EXP-000125,2025-02-22,expense,84.90,USD,supplies,Office supplies,,bank_transfer
+REV-000115,2025-02-24,revenue,738.74,USD,product_sales,Accessory order,,
+EXP-000126,2025-02-26,expense,100.71,USD,marketing,Online ads,AdReach,bank_transfer
+REV-000116,2025-02-28,revenue,1444.63,USD,product_sales,Bulk order,Northwind Co,
+EXP-000127,2025-03-03,expense,367.95,USD,marketing,Online ads,AdReach,check
+REV-000117,2025-03-05,revenue,18.59,USD,subscriptions,Premium plan,Northwind Co,cash
+REV-000118,2025-03-07,revenue,124.36,USD,subscriptions,Annual plan,Lakeview Dental,check
+EXP-000128,2025-03-09,expense,77.75,USD,supplies,Office supplies,Paper Depot,check
+EXP-000129,2025-03-12,expense,135.61,USD,software,Cloud hosting,CloudNest,bank_transfer
+EXP-000130,2025-03-14,expense,1615.66,USD,rent,Office rent,Summit Properties,cash
+EXP-000131,2025-03-14,expense,180.66,USD,utilities,Electricity,Valley Power,bank_transfer
+EXP-000132,2025-03-17,expense,241.13,USD,marketing,Online ads,AdReach,bank_transfer
+REV-000119,2025-03-22,revenue,529.26,USD,services,Training session,Lakeview Dental,
+EXP-000133,2025-03-24,expense,669.65,USD,marketing,Online ads,MailBridge,
+EXP-000134,2025-03-25,expense,53.98,USD,utilities,Internet service,Valley Power,card
+REV-000120,2025-03-28,revenue,171.07,USD,subscriptions,Premium plan,Acme Corp,card
+EXP-000135,2025-03-29,expense,183.58,USD,software,Cloud hosting,CloudNest,check
+REV-000121,2025-03-30,revenue,359.19,USD,services,Training session,Acme Corp,bank_transfer
+EXP-000136,2025-04-02,expense,115.44,USD,other_expense,Misc expense,,other
+EXP-000137,2025-04-03,expense,44.91,USD,software,Project tool license,Notion,cash
+REV-000122,2025-04-03,revenue,4128.64,USD,services,Consulting invoice,Redwood Studio,bank_transfer
+EXP-000138,2025-04-08,expense,124.77,USD,utilities,Electricity,Beehive Telecom,bank_transfer
+EXP-000139,2025-04-08,expense,126.28,USD,utilities,Electricity,Valley Power,card
+REV-000123,2025-04-08,revenue,463.95,USD,other_revenue,Referral bonus,Redwood Studio,card
+REV-000124,2025-04-11,revenue,78.94,USD,subscriptions,Monthly plan,Northwind Co,card
+EXP-000140,2025-04-13,expense,190.54,USD,utilities,Electricity,Valley Power,check
+REV-000125,2025-04-13,revenue,1791.38,USD,product_sales,Accessory order,Redwood Studio,
+EXP-000141,2025-04-14,expense,424.53,USD,payroll,Payroll run,Granite Payroll,card
+EXP-000142,2025-04-16,expense,1217.89,USD,rent,Office rent,Summit Properties,bank_transfer
+REV-000126,2025-04-21,revenue,4671.80,USD,services,Training session,Cedar Supply,bank_transfer
+REV-000127,2025-04-21,revenue,1986.87,USD,product_sales,Starter kit order,Redwood Studio,card
+EXP-000143,2025-04-25,expense,114.30,USD,utilities,Internet service,Beehive Telecom,cash
+EXP-000144,2025-05-03,expense,254.57,USD,supplies,Office supplies,,
+REV-000128,2025-05-03,revenue,961.35,USD,product_sales,Accessory order,Maple Retail,card
+REV-000129,2025-05-06,revenue,3415.78,USD,services,Training session,Redwood Studio,card
+EXP-000145,2025-05-08,expense,1492.82,USD,payroll,Payroll run,Granite Payroll,card
+EXP-000146,2025-05-09,expense,1794.20,USD,rent,Office rent,Summit Properties,check
+REV-000130,2025-05-10,revenue,1043.20,USD,product_sales,Bulk order,Northwind Co,other
+EXP-000147,2025-05-12,expense,538.54,USD,payroll,Payroll run,Granite Payroll,bank_transfer
+EXP-000148,2025-05-12,expense,168.96,USD,supplies,Office supplies,Paper Depot,card
+EXP-000149,2025-05-19,expense,120.08,USD,utilities,Internet service,Valley Power,bank_transfer
+EXP-000150,2025-05-22,expense,1221.37,USD,rent,Office rent,Summit Properties,check
+EXP-000151,2025-05-23,expense,367.77,USD,marketing,Newsletter tool,MailBridge,
+EXP-000152,2025-05-23,expense,155.69,USD,software,Project tool license,Notion,cash
+REV-000131,2025-05-25,revenue,3116.70,USD,services,Training session,Redwood Studio,card
+REV-000132,2025-05-25,revenue,2422.86,USD,services,Training session,Acme Corp,other
+REV-000133,2025-05-26,revenue,1935.86,USD,product_sales,Accessory order,Lakeview Dental,card
+REV-000134,2025-05-26,revenue,2444.87,USD,services,Training session,Brightside LLC,other
+REV-000135,2025-05-30,revenue,263.65,USD,other_revenue,Refund received,Acme Corp,card
+REV-000136,2025-05-30,revenue,945.03,USD,product_sales,Bulk order,Redwood Studio,
+REV-000137,2025-06-08,revenue,85.70,USD,subscriptions,Annual plan,Cedar Supply,
+REV-000138,2025-06-10,revenue,261.87,USD,other_revenue,Interest income,Redwood Studio,bank_transfer
+REV-000139,2025-06-12,revenue,132.44,USD,subscriptions,Annual plan,Northwind Co,bank_transfer
+EXP-000153,2025-06-13,expense,182.26,USD,software,Cloud hosting,CloudNest,bank_transfer
+EXP-000154,2025-06-13,expense,60.82,USD,software,Cloud hosting,CloudNest,other
+EXP-000155,2025-06-14,expense,166.45,USD,software,Cloud hosting,CloudNest,check
+EXP-000156,2025-06-16,expense,68.01,USD,marketing,Newsletter tool,MailBridge,cash
+REV-000140,2025-06-18,revenue,1929.25,USD,product_sales,Bulk order,Northwind Co,cash
+REV-000141,2025-06-18,revenue,2160.23,USD,product_sales,Accessory order,Acme Corp,bank_transfer
+EXP-000157,2025-06-19,expense,113.60,USD,software,Cloud hosting,CloudNest,bank_transfer
+EXP-000158,2025-06-22,expense,795.60,USD,payroll,Payroll run,Granite Payroll,bank_transfer
+REV-000142,2025-06-24,revenue,992.79,USD,product_sales,Accessory order,Redwood Studio,bank_transfer
+EXP-000159,2025-06-27,expense,1319.28,USD,payroll,Payroll run,Granite Payroll,bank_transfer
+EXP-000160,2025-06-28,expense,249.34,USD,marketing,Online ads,MailBridge,
+EXP-000161,2025-06-28,expense,685.26,USD,marketing,Newsletter tool,MailBridge,other
+EXP-000162,2025-06-28,expense,183.19,USD,other_expense,Misc expense,First Valley Bank,card
+REV-000143,2025-06-29,revenue,1693.18,USD,product_sales,Bulk order,Redwood Studio,bank_transfer
+REV-000144,2025-06-30,revenue,1520.89,USD,product_sales,Bulk order,Northwind Co,card
+EXP-000163,2025-07-01,expense,250.31,USD,supplies,Office supplies,Paper Depot,card
+REV-000145,2025-07-02,revenue,122.82,USD,subscriptions,Annual plan,,other
+REV-000146,2025-07-05,revenue,2213.98,USD,product_sales,Bulk order,,card
+REV-000147,2025-07-10,revenue,1944.64,USD,product_sales,Starter kit order,Redwood Studio,bank_transfer
+REV-000148,2025-07-12,revenue,184.51,USD,subscriptions,Premium plan,Lakeview Dental,
+REV-000149,2025-07-12,revenue,2277.44,USD,product_sales,Accessory order,Brightside LLC,other
+EXP-000164,2025-07-14,expense,82.60,USD,software,Project tool license,CloudNest,bank_transfer
+REV-000150,2025-07-17,revenue,421.84,USD,product_sales,Bulk order,Redwood Studio,card
+EXP-000165,2025-07-18,expense,45.28,USD,software,Project tool license,Notion,check
+REV-000151,2025-07-20,revenue,2681.48,USD,services,Training session,,cash
+EXP-000166,2025-07-22,expense,174.73,USD,supplies,Office supplies,,cash
+EXP-000167,2025-07-22,expense,161.88,USD,marketing,Newsletter tool,MailBridge,
+REV-000152,2025-07-22,revenue,3553.29,USD,services,Consulting invoice,Maple Retail,cash
+EXP-000168,2025-07-23,expense,230.76,USD,supplies,Office supplies,Paper Depot,cash
+EXP-000169,2025-07-26,expense,755.53,USD,payroll,Payroll run,Granite Payroll,other
+EXP-000170,2025-07-27,expense,189.20,USD,other_expense,Bank fees,,card
+REV-000153,2025-07-27,revenue,532.10,USD,product_sales,Starter kit order,Brightside LLC,
+EXP-000171,2025-08-02,expense,1360.87,USD,rent,Office rent,Summit Properties,check
+EXP-000172,2025-08-03,expense,120.30,USD,software,Project tool license,Notion,check
+EXP-000173,2025-08-06,expense,788.44,USD,marketing,Newsletter tool,AdReach,check
+REV-000154,2025-08-07,revenue,251.92,USD,other_revenue,Interest income,,other
+REV-000155,2025-08-07,revenue,3303.48,USD,services,Training session,Lakeview Dental,bank_transfer
+REV-000156,2025-08-09,revenue,154.46,USD,subscriptions,Premium plan,Acme Corp,bank_transfer
+REV-000157,2025-08-09,revenue,103.81,USD,subscriptions,Premium plan,Cedar Supply,card
+REV-000158,2025-08-11,revenue,519.95,USD,product_sales,Bulk order,Brightside LLC,bank_transfer
+REV-000159,2025-08-13,revenue,170.48,USD,subscriptions,Monthly plan,Northwind Co,bank_transfer
+EXP-000174,2025-08-15,expense,64.98,USD,software,Project tool license,Notion,card
+REV-000160,2025-08-16,revenue,44.84,USD,subscriptions,Monthly plan,Acme Corp,
+EXP-000175,2025-08-19,expense,87.16,USD,utilities,Internet service,Valley Power,cash
+EXP-000176,2025-08-19,expense,130.34,USD,software,Cloud hosting,CloudNest,card
+REV-000161,2025-08-20,revenue,77.56,USD,subscriptions,Monthly plan,Brightside LLC,cash
+REV-000162,2025-08-21,revenue,446.09,USD,product_sales,Starter kit order,Cedar Supply,cash
+REV-000163,2025-08-23,revenue,59.84,USD,other_revenue,Refund received,Northwind Co,card
+EXP-000177,2025-08-25,expense,116.74,USD,software,Project tool license,CloudNest,bank_transfer
+REV-000164,2025-08-27,revenue,29.26,USD,subscriptions,Premium plan,Cedar Supply,card
+REV-000165,2025-08-28,revenue,105.05,USD,subscriptions,Monthly plan,Cedar Supply,bank_transfer
+EXP-000178,2025-08-29,expense,564.89,USD,payroll,Payroll run,Granite Payroll,check
+EXP-000179,2025-09-03,expense,649.02,USD,marketing,Newsletter tool,MailBridge,other
+EXP-000180,2025-09-03,expense,1077.01,USD,payroll,Payroll run,Granite Payroll,other
+EXP-000181,2025-09-04,expense,169.97,USD,utilities,Electricity,Valley Power,
+EXP-000182,2025-09-05,expense,103.93,USD,supplies,Office supplies,,bank_transfer
+REV-000166,2025-09-05,revenue,1140.67,USD,product_sales,Bulk order,,other
+EXP-000183,2025-09-06,expense,1133.56,USD,payroll,Payroll run,Granite Payroll,bank_transfer
+EXP-000184,2025-09-07,expense,106.05,USD,other_expense,Bank fees,,bank_transfer
+REV-000167,2025-09-11,revenue,27.41,USD,subscriptions,Monthly plan,Cedar Supply,
+EXP-000185,2025-09-13,expense,114.40,USD,software,Project tool license,Notion,card
+REV-000168,2025-09-13,revenue,950.81,USD,product_sales,Bulk order,Cedar Supply,bank_transfer
+EXP-000186,2025-09-14,expense,101.53,USD,software,Cloud hosting,Notion,other
+REV-000169,2025-09-15,revenue,29.12,USD,subscriptions,Monthly plan,Lakeview Dental,cash
+EXP-000187,2025-09-19,expense,1740.42,USD,rent,Office rent,Summit Properties,cash
+REV-000170,2025-09-26,revenue,1202.18,USD,product_sales,Starter kit order,,cash
+REV-000171,2025-09-28,revenue,3812.65,USD,services,Training session,Northwind Co,cash
+EXP-000188,2025-09-30,expense,1358.34,USD,payroll,Payroll run,Granite Payroll,
+REV-000172,2025-09-30,revenue,1600.42,USD,product_sales,Bulk order,,cash
+EXP-000189,2025-10-02,expense,21.15,USD,software,Project tool license,Notion,check
+REV-000173,2025-10-03,revenue,138.36,USD,other_revenue,Interest income,Redwood Studio,
+REV-000174,2025-10-03,revenue,494.46,USD,services,Website build,Lakeview Dental,cash
+REV-000175,2025-10-03,revenue,142.34,USD,subscriptions,Monthly plan,Acme Corp,cash
+EXP-000190,2025-10-04,expense,282.60,USD,supplies,Office supplies,Paper Depot,cash
+REV-000176,2025-10-04,revenue,47.46,USD,product_sales,Starter kit order,,card
+REV-000177,2025-10-08,revenue,1483.08,USD,services,Website build,Brightside LLC,
+REV-000178,2025-10-09,revenue,141.39,USD,subscriptions,Premium plan,,other
+REV-000179,2025-10-13,revenue,189.37,USD,subscriptions,Annual plan,Cedar Supply,
+REV-000180,2025-10-14,revenue,102.77,USD,subscriptions,Premium plan,Northwind Co,card
+EXP-000191,2025-10-18,expense,1425.21,USD,rent,Office rent,Summit Properties,bank_transfer
+EXP-000192,2025-10-19,expense,58.63,USD,other_expense,Bank fees,,bank_transfer
+REV-000181,2025-10-24,revenue,534.52,USD,product_sales,Starter kit order,,bank_transfer
+REV-000182,2025-10-25,revenue,42.74,USD,subscriptions,Annual plan,Brightside LLC,bank_transfer
+EXP-000193,2025-10-26,expense,135.23,USD,software,Cloud hosting,CloudNest,card
+REV-000183,2025-10-26,revenue,57.76,USD,product_sales,Accessory order,Redwood Studio,
+EXP-000194,2025-10-28,expense,258.32,USD,marketing,Newsletter tool,MailBridge,cash
+REV-000184,2025-10-28,revenue,1814.49,USD,product_sales,Bulk order,Lakeview Dental,bank_transfer
+REV-000185,2025-10-30,revenue,1536.59,USD,product_sales,Accessory order,Acme Corp,
+REV-000186,2025-11-01,revenue,480.82,USD,other_revenue,Referral bonus,Redwood Studio,card
+REV-000187,2025-11-01,revenue,736.21,USD,product_sales,Accessory order,Maple Retail,other
+EXP-000195,2025-11-04,expense,1532.14,USD,payroll,Payroll run,Granite Payroll,other
+EXP-000196,2025-11-06,expense,284.28,USD,supplies,Office supplies,,bank_transfer
+EXP-000197,2025-11-07,expense,1461.51,USD,rent,Office rent,Summit Properties,check
+REV-000188,2025-11-08,revenue,248.03,USD,other_revenue,Interest income,Acme Corp,check
+EXP-000198,2025-11-09,expense,81.76,USD,supplies,Office supplies,Paper Depot,check
+EXP-000199,2025-11-11,expense,1766.24,USD,rent,Office rent,Summit Properties,cash
+REV-000189,2025-11-12,revenue,249.42,USD,other_revenue,Interest income,Brightside LLC,bank_transfer
+EXP-000200,2025-11-18,expense,214.34,USD,supplies,Office supplies,Paper Depot,other
+REV-000190,2025-11-19,revenue,2792.25,USD,product_sales,Accessory order,Northwind Co,bank_transfer
+REV-000191,2025-11-19,revenue,26.86,USD,subscriptions,Premium plan,Acme Corp,cash
+REV-000192,2025-11-21,revenue,216.15,USD,subscriptions,Annual plan,Cedar Supply,card
+EXP-000201,2025-11-22,expense,72.93,USD,marketing,Online ads,AdReach,cash
+REV-000193,2025-11-22,revenue,462.55,USD,other_revenue,Refund received,Redwood Studio,bank_transfer
+REV-000194,2025-11-23,revenue,4447.25,USD,services,Consulting invoice,Maple Retail,card
+REV-000195,2025-11-24,revenue,205.09,USD,subscriptions,Annual plan,Northwind Co,cash
+REV-000196,2025-11-25,revenue,1793.71,USD,services,Training session,Lakeview Dental,bank_transfer
+EXP-000202,2025-11-26,expense,253.98,USD,utilities,Internet service,Beehive Telecom,card
+EXP-000203,2025-11-26,expense,1733.37,USD,rent,Office rent,Summit Properties,card
+EXP-000204,2025-11-27,expense,81.52,USD,software,Cloud hosting,CloudNest,card
+REV-000197,2025-11-30,revenue,211.46,USD,subscriptions,Monthly plan,Cedar Supply,
+REV-000198,2025-12-01,revenue,2488.86,USD,product_sales,Accessory order,Cedar Supply,other
+REV-000199,2025-12-01,revenue,231.22,USD,subscriptions,Monthly plan,Brightside LLC,bank_transfer
+EXP-000205,2025-12-02,expense,112.39,USD,software,Project tool license,Notion,
+EXP-000206,2025-12-02,expense,146.35,USD,other_expense,Bank fees,First Valley Bank,check
+REV-000200,2025-12-02,revenue,64.06,USD,product_sales,Accessory order,,card
+REV-000201,2025-12-02,revenue,5919.78,USD,services,Consulting invoice,,other
+EXP-000207,2025-12-06,expense,35.78,USD,software,Project tool license,Notion,check
+REV-000202,2025-12-06,revenue,5269.48,USD,services,Training session,Northwind Co,bank_transfer
+REV-000203,2025-12-07,revenue,477.23,USD,product_sales,Starter kit order,Cedar Supply,check
+REV-000204,2025-12-07,revenue,2023.31,USD,services,Training session,Cedar Supply,cash
+REV-000205,2025-12-09,revenue,129.24,USD,subscriptions,Annual plan,,other
+EXP-000208,2025-12-10,expense,95.72,USD,software,Cloud hosting,Notion,other
+EXP-000209,2025-12-10,expense,182.97,USD,supplies,Office supplies,,bank_transfer
+EXP-000210,2025-12-11,expense,171.31,USD,utilities,Internet service,Beehive Telecom,other
+EXP-000211,2025-12-11,expense,10.57,USD,other_expense,Bank fees,,bank_transfer
+REV-000206,2025-12-11,revenue,311.75,USD,other_revenue,Interest income,Brightside LLC,other
+REV-000207,2025-12-12,revenue,1587.13,USD,product_sales,Accessory order,Redwood Studio,
+REV-000208,2025-12-15,revenue,2234.38,USD,services,Consulting invoice,Redwood Studio,other
+REV-000209,2025-12-17,revenue,751.27,USD,services,Training session,Maple Retail,bank_transfer
+REV-000210,2025-12-19,revenue,26.54,USD,subscriptions,Premium plan,Acme Corp,other
+REV-000211,2025-12-20,revenue,209.03,USD,subscriptions,Premium plan,Lakeview Dental,check
+REV-000212,2025-12-23,revenue,1487.32,USD,product_sales,Starter kit order,,card
+REV-000213,2025-12-24,revenue,30.91,USD,subscriptions,Premium plan,Lakeview Dental,card
+REV-000214,2025-12-25,revenue,988.28,USD,product_sales,Starter kit order,Brightside LLC,other
+REV-000215,2025-12-25,revenue,160.63,USD,subscriptions,Premium plan,Acme Corp,bank_transfer
+EXP-000212,2025-12-26,expense,472.03,USD,marketing,Newsletter tool,AdReach,bank_transfer
+REV-000216,2025-12-28,revenue,5849.98,USD,services,Consulting invoice,Maple Retail,cash
+REV-000217,2025-12-29,revenue,345.25,USD,other_revenue,Referral bonus,Brightside LLC,cash
+REV-000218,2025-12-31,revenue,1324.94,USD,product_sales,Bulk order,Acme Corp,bank_transfer
+REV-000219,2026-01-03,revenue,3982.86,USD,services,Website build,Acme Corp,card
+REV-000220,2026-01-04,revenue,154.94,USD,subscriptions,Monthly plan,Northwind Co,bank_transfer
+EXP-000213,2026-01-06,expense,522.46,USD,marketing,Newsletter tool,MailBridge,
+EXP-000214,2026-01-07,expense,1251.95,USD,rent,Office rent,Summit Properties,other
+EXP-000215,2026-01-08,expense,128.50,USD,software,Project tool license,Notion,
+REV-000221,2026-01-09,revenue,105.04,USD,subscriptions,Annual plan,Acme Corp,cash
+REV-000222,2026-01-10,revenue,1250.76,USD,product_sales,Bulk order,Northwind Co,other
+EXP-000216,2026-01-11,expense,958.06,USD,payroll,Payroll run,Granite Payroll,card
+EXP-000217,2026-01-12,expense,171.06,USD,software,Project tool license,CloudNest,cash
+EXP-000218,2026-01-19,expense,1700.24,USD,rent,Office rent,Summit Properties,cash
+EXP-000219,2026-01-20,expense,110.81,USD,software,Cloud hosting,CloudNest,
+REV-000223,2026-01-22,revenue,1101.24,USD,services,Consulting invoice,Brightside LLC,check
+REV-000224,2026-01-25,revenue,3939.71,USD,services,Consulting invoice,Brightside LLC,cash
+EXP-000220,2026-01-27,expense,110.67,USD,software,Cloud hosting,CloudNest,cash
+EXP-000221,2026-01-31,expense,24.83,USD,software,Project tool license,Notion,cash
+EXP-000222,2026-01-31,expense,219.62,USD,marketing,Online ads,AdReach,bank_transfer
+EXP-000223,2026-02-03,expense,247.30,USD,supplies,Office supplies,,cash
+EXP-000224,2026-02-06,expense,104.27,USD,supplies,Office supplies,,check
+REV-000225,2026-02-06,revenue,1071.58,USD,services,Website build,,bank_transfer
+EXP-000225,2026-02-11,expense,1363.00,USD,rent,Office rent,Summit Properties,other
+EXP-000226,2026-02-11,expense,130.67,USD,other_expense,Misc expense,First Valley Bank,bank_transfer
+REV-000226,2026-02-14,revenue,2156.62,USD,product_sales,Accessory order,Acme Corp,other
+EXP-000227,2026-02-16,expense,157.12,USD,software,Project tool license,CloudNest,check
+REV-000227,2026-02-18,revenue,166.34,USD,subscriptions,Monthly plan,Brightside LLC,card
+REV-000228,2026-02-18,revenue,450.33,USD,other_revenue,Referral bonus,Redwood Studio,card
+EXP-000228,2026-02-19,expense,14.03,USD,software,Cloud hosting,Notion,check
+EXP-000229,2026-02-20,expense,104.80,USD,supplies,Office supplies,Paper Depot,bank_transfer
+EXP-000230,2026-02-20,expense,1004.82,USD,payroll,Payroll run,Granite Payroll,bank_transfer
+REV-000229,2026-02-20,revenue,617.47,USD,product_sales,Starter kit order,Brightside LLC,bank_transfer
+REV-000230,2026-02-21,revenue,1953.17,USD,product_sales,Bulk order,Acme Corp,bank_transfer
+EXP-000231,2026-02-23,expense,845.00,USD,payroll,Payroll run,Granite Payroll,
+EXP-000232,2026-02-23,expense,130.23,USD,software,Project tool license,Notion,cash
+REV-000231,2026-02-25,revenue,810.13,USD,services,Website build,Northwind Co,check
+REV-000232,2026-02-25,revenue,106.58,USD,subscriptions,Premium plan,,other
+REV-000233,2026-03-02,revenue,376.49,USD,services,Website build,Acme Corp,
+REV-000234,2026-03-04,revenue,228.82,USD,product_sales,Starter kit order,Maple Retail,cash
+EXP-000233,2026-03-06,expense,141.09,USD,software,Project tool license,CloudNest,check
+REV-000235,2026-03-06,revenue,1071.96,USD,product_sales,Bulk order,Maple Retail,card
+EXP-000234,2026-03-07,expense,453.31,USD,marketing,Online ads,MailBridge,bank_transfer
+REV-000236,2026-03-09,revenue,166.19,USD,subscriptions,Premium plan,Cedar Supply,card
+EXP-000235,2026-03-10,expense,54.72,USD,utilities,Electricity,Beehive Telecom,card
+EXP-000236,2026-03-15,expense,1503.90,USD,rent,Office rent,Summit Properties,cash
+REV-000237,2026-03-17,revenue,56.00,USD,subscriptions,Annual plan,Lakeview Dental,other
+REV-000238,2026-03-17,revenue,178.66,USD,product_sales,Starter kit order,,check
+EXP-000237,2026-03-18,expense,656.23,USD,marketing,Online ads,AdReach,bank_transfer
+REV-000239,2026-03-18,revenue,2119.53,USD,product_sales,Starter kit order,Lakeview Dental,card
+EXP-000238,2026-03-20,expense,757.83,USD,marketing,Online ads,AdReach,
+EXP-000239,2026-03-21,expense,919.75,USD,payroll,Payroll run,Granite Payroll,card
+REV-000240,2026-03-22,revenue,1344.53,USD,product_sales,Bulk order,Acme Corp,bank_transfer
+REV-000241,2026-03-23,revenue,3121.23,USD,services,Website build,Redwood Studio,check
+EXP-000240,2026-03-27,expense,230.36,USD,supplies,Office supplies,Paper Depot,check
+EXP-000241,2026-03-27,expense,1368.36,USD,rent,Office rent,Summit Properties,card
+EXP-000242,2026-03-29,expense,98.63,USD,supplies,Office supplies,,card
+REV-000242,2026-03-29,revenue,2030.95,USD,product_sales,Accessory order,Maple Retail,other
+EXP-000243,2026-03-31,expense,336.52,USD,marketing,Newsletter tool,AdReach,cash
+REV-000243,2026-03-31,revenue,1845.06,USD,product_sales,Bulk order,Cedar Supply,card
+REV-000244,2026-04-05,revenue,394.49,USD,product_sales,Bulk order,Acme Corp,
+REV-000245,2026-04-09,revenue,4703.23,USD,services,Training session,Northwind Co,check
+EXP-000244,2026-04-11,expense,153.59,USD,supplies,Office supplies,,cash
+REV-000246,2026-04-11,revenue,1229.00,USD,product_sales,Starter kit order,,other
+EXP-000245,2026-04-16,expense,422.33,USD,payroll,Payroll run,Granite Payroll,cash
+EXP-000246,2026-04-16,expense,88.47,USD,supplies,Office supplies,,cash
+EXP-000247,2026-04-21,expense,72.93,USD,supplies,Office supplies,Paper Depot,other
+REV-000247,2026-04-21,revenue,64.44,USD,subscriptions,Annual plan,Brightside LLC,card
+REV-000248,2026-04-22,revenue,622.47,USD,product_sales,Bulk order,Redwood Studio,
+REV-000249,2026-04-23,revenue,2728.44,USD,services,Training session,Acme Corp,bank_transfer
+EXP-000248,2026-04-25,expense,541.56,USD,marketing,Newsletter tool,MailBridge,bank_transfer
+REV-000250,2026-04-25,revenue,3694.03,USD,services,Website build,Lakeview Dental,bank_transfer
+REV-000251,2026-04-25,revenue,41.30,USD,subscriptions,Monthly plan,Acme Corp,cash
+REV-000252,2026-04-26,revenue,111.86,USD,other_revenue,Referral bonus,Cedar Supply,check
+REV-000253,2026-04-27,revenue,4394.15,USD,services,Website build,Acme Corp,cash
+REV-000254,2026-04-28,revenue,122.17,USD,subscriptions,Monthly plan,Brightside LLC,
+REV-000255,2026-04-29,revenue,173.32,USD,subscriptions,Premium plan,Brightside LLC,check
+REV-000256,2026-04-29,revenue,2910.63,USD,services,Consulting invoice,,cash
+REV-000257,2026-04-29,revenue,1128.89,USD,product_sales,Starter kit order,Cedar Supply,check
+REV-000258,2026-04-30,revenue,1410.43,USD,product_sales,Starter kit order,Lakeview Dental,card
+REV-000259,2026-05-07,revenue,659.12,USD,product_sales,Accessory order,Redwood Studio,card
+EXP-000249,2026-05-09,expense,125.34,USD,utilities,Electricity,Beehive Telecom,check
+EXP-000250,2026-05-13,expense,697.79,USD,marketing,Newsletter tool,MailBridge,
+REV-000260,2026-05-14,revenue,4294.48,USD,services,Website build,Brightside LLC,other
+EXP-000251,2026-05-15,expense,193.64,USD,software,Cloud hosting,Notion,
+REV-000261,2026-05-15,revenue,80.81,USD,subscriptions,Annual plan,Acme Corp,bank_transfer
+EXP-000252,2026-05-20,expense,1640.65,USD,rent,Office rent,Summit Properties,
+EXP-000253,2026-05-23,expense,1255.88,USD,rent,Office rent,Summit Properties,card
+EXP-000254,2026-05-24,expense,1377.27,USD,payroll,Payroll run,Granite Payroll,other
+EXP-000255,2026-05-25,expense,243.00,USD,utilities,Electricity,Valley Power,cash
+REV-000262,2026-05-27,revenue,1378.03,USD,services,Consulting invoice,Cedar Supply,
+REV-000263,2026-05-28,revenue,717.44,USD,product_sales,Starter kit order,Maple Retail,card
+REV-000264,2026-05-30,revenue,4754.72,USD,services,Website build,Cedar Supply,check
+REV-000265,2026-06-02,revenue,24.63,USD,subscriptions,Annual plan,Lakeview Dental,cash
+EXP-000256,2026-06-05,expense,540.63,USD,payroll,Payroll run,Granite Payroll,cash
+REV-000266,2026-06-09,revenue,30.22,USD,subscriptions,Monthly plan,Cedar Supply,bank_transfer
+REV-000267,2026-06-10,revenue,109.31,USD,subscriptions,Premium plan,Cedar Supply,cash
+EXP-000257,2026-06-15,expense,123.15,USD,software,Project tool license,Notion,bank_transfer
+REV-000268,2026-06-15,revenue,2328.93,USD,product_sales,Bulk order,Redwood Studio,other
+REV-000269,2026-06-18,revenue,4283.79,USD,services,Training session,Maple Retail,cash
+REV-000270,2026-06-18,revenue,158.15,USD,subscriptions,Monthly plan,Lakeview Dental,cash
+REV-000271,2026-06-19,revenue,1057.24,USD,services,Training session,Maple Retail,check
+REV-000272,2026-06-20,revenue,2490.47,USD,product_sales,Starter kit order,Acme Corp,other
+EXP-000258,2026-06-21,expense,131.18,USD,supplies,Office supplies,Paper Depot,card
+REV-000273,2026-06-23,revenue,1180.16,USD,product_sales,Bulk order,Redwood Studio,card
+REV-000274,2026-06-24,revenue,174.64,USD,subscriptions,Monthly plan,Northwind Co,bank_transfer
+EXP-000259,2026-06-25,expense,1219.93,USD,rent,Office rent,Summit Properties,card
+REV-000275,2026-06-25,revenue,2718.27,USD,services,Website build,Lakeview Dental,
+REV-000276,2026-06-26,revenue,144.91,USD,subscriptions,Monthly plan,Brightside LLC,check
+EXP-000260,2026-06-27,expense,1333.67,USD,rent,Office rent,Summit Properties,cash
+REV-000277,2026-06-28,revenue,2305.96,USD,services,Consulting invoice,Maple Retail,other
+EXP-000261,2026-06-29,expense,102.84,USD,supplies,Office supplies,Paper Depot,cash
+EXP-000262,2026-07-13,expense,131.43,USD,software,Project tool license,Notion,bank_transfer
+EXP-000263,2026-07-15,expense,799.14,USD,marketing,Newsletter tool,MailBridge,bank_transfer
+EXP-000264,2026-07-16,expense,977.65,USD,payroll,Payroll run,Granite Payroll,
+EXP-000265,2026-07-18,expense,378.07,USD,marketing,Online ads,MailBridge,check
+EXP-000266,2026-07-20,expense,403.69,USD,marketing,Online ads,MailBridge,card
+EXP-000267,2026-07-21,expense,228.20,USD,utilities,Electricity,Valley Power,cash
+EXP-000268,2026-07-21,expense,85.12,USD,supplies,Office supplies,,bank_transfer
+REV-000278,2026-07-23,revenue,1261.26,USD,product_sales,Accessory order,Lakeview Dental,cash
+EXP-000269,2026-07-24,expense,224.59,USD,supplies,Office supplies,,check
+EXP-000270,2026-07-29,expense,46.29,USD,utilities,Electricity,Valley Power,other
+REV-000279,2026-07-31,revenue,140.52,USD,subscriptions,Premium plan,Brightside LLC,check
+EXP-000271,2026-08-01,expense,742.05,USD,marketing,Newsletter tool,MailBridge,card
+REV-000280,2026-08-03,revenue,99.80,USD,product_sales,Accessory order,,card
+EXP-000272,2026-08-06,expense,139.29,USD,software,Cloud hosting,CloudNest,card
+EXP-000273,2026-08-07,expense,1085.95,USD,payroll,Payroll run,Granite Payroll,card
+EXP-000274,2026-08-09,expense,16.64,USD,software,Cloud hosting,Notion,card
+EXP-000275,2026-08-15,expense,191.87,USD,supplies,Office supplies,,card
+EXP-000276,2026-08-19,expense,122.46,USD,supplies,Office supplies,Paper Depot,cash
+REV-000281,2026-08-19,revenue,118.26,USD,subscriptions,Annual plan,Brightside LLC,bank_transfer
+REV-000282,2026-08-19,revenue,177.34,USD,other_revenue,Refund received,Maple Retail,check
+EXP-000277,2026-08-21,expense,132.45,USD,utilities,Internet service,Valley Power,other
+EXP-000278,2026-08-22,expense,84.79,USD,software,Project tool license,Notion,bank_transfer
+REV-000283,2026-08-22,revenue,527.08,USD,product_sales,Starter kit order,,cash
+REV-000284,2026-08-23,revenue,4139.20,USD,services,Consulting invoice,Maple Retail,check
+REV-000285,2026-08-23,revenue,2237.38,USD,product_sales,Bulk order,Acme Corp,cash
+REV-000286,2026-08-25,revenue,4774.96,USD,services,Training session,Acme Corp,check
+EXP-000279,2026-08-27,expense,686.69,USD,marketing,Newsletter tool,MailBridge,other
+EXP-000280,2026-08-27,expense,151.12,USD,supplies,Office supplies,,
+REV-000287,2026-08-27,revenue,248.80,USD,product_sales,Starter kit order,Cedar Supply,cash
+REV-000288,2026-08-27,revenue,191.23,USD,subscriptions,Monthly plan,Maple Retail,cash
+REV-000289,2026-08-28,revenue,2872.25,USD,services,Training session,Northwind Co,check
+EXP-000281,2026-09-01,expense,105.49,USD,other_expense,Bank fees,First Valley Bank,bank_transfer
+EXP-000282,2026-09-02,expense,605.63,USD,marketing,Online ads,MailBridge,
+EXP-000283,2026-09-04,expense,186.75,USD,supplies,Office supplies,Paper Depot,other
+EXP-000284,2026-09-05,expense,238.99,USD,marketing,Newsletter tool,MailBridge,bank_transfer
+EXP-000285,2026-09-07,expense,49.00,USD,utilities,Internet service,Beehive Telecom,cash
+EXP-000286,2026-09-07,expense,704.31,USD,marketing,Online ads,AdReach,card
+REV-000290,2026-09-10,revenue,53.60,USD,other_revenue,Refund received,Acme Corp,bank_transfer
+REV-000291,2026-09-11,revenue,632.30,USD,product_sales,Starter kit order,Redwood Studio,check
+EXP-000287,2026-09-17,expense,92.34,USD,utilities,Electricity,Beehive Telecom,other
+EXP-000288,2026-09-18,expense,615.84,USD,marketing,Newsletter tool,MailBridge,cash
+REV-000292,2026-09-18,revenue,966.33,USD,services,Website build,Redwood Studio,other
+REV-000293,2026-09-21,revenue,117.17,USD,subscriptions,Monthly plan,Brightside LLC,bank_transfer
+REV-000294,2026-09-23,revenue,712.86,USD,product_sales,Starter kit order,,
+REV-000295,2026-09-24,revenue,2203.07,USD,product_sales,Starter kit order,Maple Retail,bank_transfer
+EXP-000289,2026-09-25,expense,238.81,USD,supplies,Office supplies,Paper Depot,card
+EXP-000290,2026-09-25,expense,115.67,USD,other_expense,Misc expense,,other
+EXP-000291,2026-09-25,expense,1532.67,USD,rent,Office rent,Summit Properties,check
+EXP-000292,2026-09-26,expense,78.26,USD,software,Cloud hosting,Notion,card
+EXP-000293,2026-09-29,expense,132.86,USD,utilities,Internet service,Valley Power,check
+REV-000296,2026-09-29,revenue,301.81,USD,product_sales,Starter kit order,Northwind Co,bank_transfer
+EXP-000294,2026-09-30,expense,1140.41,USD,payroll,Payroll run,Granite Payroll,other
+EXP-000295,2026-10-05,expense,511.35,USD,marketing,Online ads,MailBridge,card
+EXP-000296,2026-10-17,expense,137.29,USD,utilities,Electricity,Valley Power,cash
+REV-000297,2026-10-19,revenue,945.58,USD,product_sales,Accessory order,Brightside LLC,bank_transfer
+EXP-000297,2026-10-21,expense,77.95,USD,supplies,Office supplies,,other
+REV-000298,2026-10-22,revenue,110.98,USD,subscriptions,Monthly plan,Cedar Supply,bank_transfer
+REV-000299,2026-10-22,revenue,113.87,USD,subscriptions,Premium plan,Brightside LLC,
+EXP-000298,2026-10-25,expense,191.06,USD,utilities,Electricity,Beehive Telecom,cash
+EXP-000299,2026-10-26,expense,704.32,USD,payroll,Payroll run,Granite Payroll,
+REV-000300,2026-10-28,revenue,82.96,USD,subscriptions,Annual plan,Acme Corp,
+EXP-000300,2026-10-30,expense,140.01,USD,software,Cloud hosting,CloudNest,
