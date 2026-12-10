@@ -1,0 +1,15 @@
+transaction_id,transaction_date,type,amount,currency,category,description,counterparty,payment_method
+EXP-CAT-001,03/01/26,expense,1200,USD,Rent,Monthly office rent,Office Landlord,bank_transfer
+EXP-CAT-002,03/02/26,expense,45,USD,rent,Storage rental,Storage Co,card
+EXP-CAT-003,03/03/26,expense,89.99,USD,RENT,Additional workspace rent,Workspace Co,card
+EXP-CAT-004,03/04/26,expense,75,USD,software,Software subscription,Canva,card
+EXP-CAT-005,03/05/26,expense,120,USD,Software,Accounting software,QuickBooks,bank_transfer
+EXP-CAT-006,03/06/26,expense,50,USD,software tools,Design tool subscription,Figma,card
+EXP-CAT-007,03/07/26,expense,150,USD,Marketing,Online advertisement,Google Ads,card
+EXP-CAT-008,03/08/26,expense,60,USD,marketing expense,Social media promotion,Meta,card
+EXP-CAT-009,03/09/26,expense,30,USD,Office Supplies,Printer paper and pens,Staples,card
+EXP-CAT-010,03/10/26,expense,20,USD,supplies,Office supplies,Target,card
+EXP-CAT-011,03/11/26,expense,180,USD,utilities,Electricity bill,City Power,bank_transfer
+EXP-CAT-012,03/12/26,expense,42,USD,Travel,Client meeting transportation,Uber,card
+EXP-CAT-013,03/13/26,expense,18.5,USD,office_snacks,Team refreshments,Local Market,cash
+EXP-CAT-014,03/14/26,expense,25,USD,random_category,Unknown test category,Unknown Vendor,card
