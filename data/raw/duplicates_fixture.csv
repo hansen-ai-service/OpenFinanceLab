@@ -1,0 +1,26 @@
+transaction_id,transaction_date,type,amount,currency,category,description,counterparty,payment_method
+REV-000001,2024-01-14,revenue,71.31,USD,subscriptions,Annual plan,Maple Retail,check
+REV-000002,2024-02-21,revenue,1968.93,USD,product_sales,Bulk order,Brightside LLC,bank_transfer
+REV-000003,2024-03-02,revenue,270.61,USD,product_sales,Starter kit order,Brightside LLC,other
+REV-000004,2024-07-17,revenue,255.26,USD,other_revenue,Interest income,Cedar Supply,check
+REV-000005,2024-07-28,revenue,3847.85,USD,services,Consulting invoice,Cedar Supply,cash
+REV-000006,2025-02-11,revenue,1902.00,USD,product_sales,Bulk order,Brightside LLC,cash
+REV-000007,2025-03-16,revenue,4302.90,USD,services,Website build,Acme Corp,card
+REV-000008,2025-08-15,revenue,718.33,USD,services,Consulting invoice,Acme Corp,cash
+REV-000009,2026-01-10,revenue,82.00,USD,subscriptions,Monthly plan,Acme Corp,
+REV-000010,2026-07-29,revenue,1430.68,USD,product_sales,Starter kit order,Northwind Co,card
+EXP-000001,2024-08-12,expense,60.08,USD,other_expense,Bank fees,,other
+EXP-000002,2024-10-10,expense,1533.92,USD,rent,Office rent,Summit Properties,card
+EXP-000003,2024-10-19,expense,397.18,USD,marketing,Online ads,AdReach,
+EXP-000004,2025-03-25,expense,146.26,USD,utilities,Internet service,Beehive Telecom,card
+EXP-000005,2025-05-16,expense,93.54,USD,utilities,Electricity,,check
+EXP-000006,2025-06-22,expense,264.78,USD,supplies,Office supplies,,check
+EXP-000007,2025-06-30,expense,1659.94,USD,rent,Office rent,Summit Properties,other
+EXP-000008,2025-10-06,expense,89.67,USD,supplies,Office supplies,,
+EXP-000009,2025-10-08,expense,141.45,USD,other_expense,Misc expense,Mountain Credit Union,bank_transfer
+EXP-000010,2026-07-17,expense,129.54,USD,software,Project tool license,Taskly,check
+REV-000011,2024-03-02,revenue,270.61,USD,product_sales,Starter kit order,Brightside LLC,other
+EXP-000011,2024-10-19,expense,397.18,USD,marketing,Online ads,AdReach,
+EXP-000012,2024-10-19,expense,397.18,USD,marketing,Online ads,AdReach,
+EXP-000013,2026-07-17,expense,129.54,USD,software,Project tool license,Taskly,check
+EXP-000014,2025-05-16,expense,93.54,USD,utilities,Electricity,,check
