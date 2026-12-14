@@ -4,9 +4,10 @@ import csv
 import io
 from pathlib import Path
 
-from validation.required_fields import REQUIRED_FIELDS
 
 # Column order from the schema (section 6). Every record has all of these keys.
+# This module does not import anything from the validation package, so the parser
+# works on its own, wherever it is run from.
 COLUMNS: tuple[str, ...] = (
     "transaction_id",
     "transaction_date",
@@ -18,7 +19,18 @@ COLUMNS: tuple[str, ...] = (
     "counterparty",
     "payment_method",
 )
-OPTIONAL_COLUMNS: tuple[str, ...] = tuple(c for c in COLUMNS if c not in REQUIRED_FIELDS)
+
+# Required columns from the schema (section 4). A test checks that this list stays
+# the same as REQUIRED_FIELDS in validation/required_fields.py (OFL-019).
+REQUIRED_COLUMNS: tuple[str, ...] = (
+    "transaction_id",
+    "transaction_date",
+    "type",
+    "amount",
+    "currency",
+    "category",
+)
+OPTIONAL_COLUMNS: tuple[str, ...] = tuple(c for c in COLUMNS if c not in REQUIRED_COLUMNS)
 
 Record = dict  # one parsed row: column name -> text, or None for empty optional values
 
@@ -78,7 +90,7 @@ def _check_header(row: list[str]) -> list[str]:
     if repeated:
         raise CsvParseError(f"The header repeats these columns: {', '.join(map(repr, repeated))}.")
 
-    missing = [name for name in REQUIRED_FIELDS if name not in header]
+    missing = [name for name in REQUIRED_COLUMNS if name not in header]
     if missing:
         raise CsvParseError(f"The file is missing required columns: {', '.join(missing)}.")
 
