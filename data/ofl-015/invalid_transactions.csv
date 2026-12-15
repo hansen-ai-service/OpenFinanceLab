@@ -1,0 +1,21 @@
+transaction_id,transaction_date,type,amount,currency,category,description,counterparty,payment_method
+CTRL-001,2026-03-14,revenue,1250.00,USD,services,Valid consulting invoice,Acme Corp,bank_transfer
+CTRL-002,2026-03-15,expense,89.99,USD,software,Valid SaaS purchase,Notion,card
+ERR-MISSING-AMOUNT,2026-03-16,expense,,USD,software,Blank required amount,Notion,card
+ERR-MISSING-DATE,,expense,89.99,USD,software,Blank required date,Notion,card
+ERR-INVALID-DATE,2026-02-30,expense,89.99,USD,software,Impossible calendar date,Notion,card
+ERR-FUTURE-DATE,2099-01-01,revenue,500.00,USD,product_sales,Future transaction date,Future Corp,bank_transfer
+ERR-MALFORMED-DATE,03/18/2026,expense,25.00,USD,supplies,Date uses wrong format,Office Depot,card
+ERR-MISSING-TYPE,2026-03-19,,75.00,USD,utilities,Blank required type,Utility Co,card
+ERR-INVALID-TYPE,2026-03-20,income,300.00,USD,other_revenue,Unsupported transaction type,Client A,bank_transfer
+ERR-NONNUMERIC-AMOUNT,2026-03-21,expense,not-a-number,USD,marketing,Amount is text,Ad Network,card
+ERR-NEGATIVE-AMOUNT,2026-03-22,expense,-50.00,USD,marketing,Amount must be positive,Ad Network,card
+ERR-THREE-DECIMAL-AMOUNT,2026-03-23,revenue,10.999,USD,subscriptions,Amount has three decimal places,Subscriber Co,card
+ERR-MULTI-001,2026-03-30,income,not-a-number,US$,other_revenue,Invalid type amount and currency,Client C,card
+ERR-MALFORMED-CURRENCY,2026-03-24,revenue,99.99,US$,other_revenue,Malformed currency code,Client B,bank_transfer
+ERR-MISSING-CURRENCY,2026-03-25,expense,40.00,,supplies,Blank required currency,Office Depot,cash
+ERR-UNKNOWN-CATEGORY,2026-03-26,expense,60.00,USD,travel,Category is not allowed,Airline Co,card
+ERR-CATEGORY-MISMATCH,2026-03-27,revenue,200.00,USD,rent,Revenue cannot use expense category,Landlord,bank_transfer
+ERR-MISSING-CATEGORY,2026-03-28,expense,35.00,USD,,Blank required category,Office Depot,cash
+ERR-INVALID-PAYMENT,2026-03-29,expense,25.00,USD,utilities,Unsupported payment method,Utility Co,crypto
+ERR-MULTI-002,2099-01-01,revenue,400.00,USD,rent,Future date category mismatch and payment error,Landlord,crypto
