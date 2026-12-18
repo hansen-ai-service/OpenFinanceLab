@@ -2,17 +2,20 @@
 
 ## Purpose
 
-This document explains how OpenFinanceLab calculates monthly revenue for the first release.
+This document explains how OpenFinanceLab calculates monthly revenue for
+the first release, including the treatment of refunds and duplicates.
 
 ## Calculation rules
 
-Monthly revenue is the total amount of all accepted, valid revenue transactions for the selected calendar month.
+Monthly net revenue is the total of accepted, valid revenue transactions
+minus accepted, valid refund transactions for the selected calendar month.
 
 A transaction is included when:
 
-- Its `type` is `revenue`.
+- Its `type` is `revenue` or `refund`.
 - Its `transaction_date` falls within the selected month and year.
-- Its `category` is one of the allowed revenue categories: `product_sales`, `services`, `subscriptions`, or `other_revenue`.
+- Its `category` is one of the allowed revenue categories:
+  `product_sales`, `services`, `subscriptions`, or `other_revenue`.
 - Its `amount` is greater than zero and has no more than two decimal places.
 - It meets the other validation rules in the transaction schema.
 
@@ -20,30 +23,55 @@ Expense transactions and transactions from other months are not included.
 
 **Formula:**
 
-Monthly revenue = Sum of all valid revenue transaction amounts for the selected month
+Monthly net revenue = Revenue transactions − Refund transactions
 
-Amounts should be calculated using exact decimal values and displayed in USD with two decimal places. If there are no qualifying revenue transactions for the selected month, the monthly total is $0.00.
+Amounts are calculated using exact decimal values and displayed in USD
+with two decimal places. If there are no qualifying revenue or refund
+transactions for the selected month, the monthly net revenue is $0.00.
 
-## Refunds, negative amounts, and duplicates
+## Refunds and negative amounts
 
-The current transaction schema does not allow negative or zero amounts. It does not define how refunds should be recorded or deducted from revenue. The team needs to agree on a refund or adjustment approach before net revenue after refunds can be calculated.
+A refund is recorded as a transaction with the type `refund` and a
+positive amount. The refund amount is subtracted from revenue in the
+month shown in the refund's `transaction_date`.
 
-The schema defines how to identify duplicate transactions, but it does not specify whether flagged duplicates should be excluded from reports. The team needs to agree on how duplicate review affects the accepted transactions used in calculations.
+For example, if a sale occurs in March and the customer is refunded in
+April, the refund reduces April's net revenue. A month with refunds but
+no revenue transactions can therefore have a negative net revenue total.
+
+Individual transaction amounts must remain greater than zero. Negative
+and zero transaction amounts are not accepted.
+
+**Schema change needed:** The transaction schema must be updated to include
+`refund` as an allowed transaction type and permit it to use revenue
+categories.
+
+## Duplicate transactions
+
+Transactions matching the duplicate criteria in the transaction schema
+are flagged as possible duplicates for review.
+
+- A confirmed duplicate is excluded from the calculation.
+- A transaction confirmed as legitimate remains in the calculation.
+- Possible duplicates are not automatically deleted.
 
 ## Worked example
 
-The following transactions are available:
+The following accepted, valid transactions are available:
 
 | Transaction ID | Date | Type | Category | Amount |
 |---|---|---|---|---:|
 | REV-000001 | 2026-03-05 | revenue | product_sales | $1,200.00 |
 | REV-000002 | 2026-03-14 | revenue | services | $850.00 |
 | REV-000003 | 2026-03-20 | revenue | subscriptions | $125.00 |
+| REF-000001 | 2026-03-22 | refund | product_sales | $100.00 |
 | EXP-000001 | 2026-03-25 | expense | rent | $600.00 |
 | REV-000004 | 2026-04-02 | revenue | product_sales | $500.00 |
 
-For March 2026, the first three transactions are included. The rent transaction is excluded because it is an expense, and REV-000004 is excluded because it occurred in April.
+The three March revenue transactions are added, and the March refund is
+subtracted. The rent transaction is excluded because it is an expense.
+The April revenue transaction is excluded because it is outside March.
 
-March 2026 revenue = $1,200.00 + $850.00 + $125.00
+March 2026 net revenue = $1,200.00 + $850.00 + $125.00 − $100.00
 
-**Expected result: $2,175.00**
+**Expected result: $2,075.00**
