@@ -7,7 +7,7 @@ import pytest
 from ingestion.csv_parser import COLUMNS, REQUIRED_COLUMNS, CsvParseError, parse_csv, parse_csv_bytes
 from validation.required_fields import REQUIRED_FIELDS, MissingFieldError, validate_required_fields
 
-SAMPLE_FILE = Path(__file__).resolve().parents[2] / "docs" / "OFL-010" / "sample_transactions.csv"
+SAMPLE_FILE = Path(__file__).resolve().parents[2] / "data" / "raw" / "sample_transactions.csv"
 
 HEADER = ",".join(COLUMNS)
 ROW = "EXP-000001,2026-03-15,expense,89.99,USD,software,Monthly SaaS license,Notion,card"
