@@ -12,10 +12,10 @@ transaction-schema.md
 |---|---|---|---|---|
 | transaction_id | string | Yes | Unique label for the transaction | 1-64 characters, unique across the dataset |
 | transaction_date | date | Yes | When the transaction happened | Format YYYY-MM-DD, not in the future |
-| type | enum | Yes | Direction of money | `revenue` or `expense` |
+| type | enum | Yes | Identifies revenue, expenses, or refunds | `revenue`, `expense`, or `refund` |
 | amount | decimal | Yes | Value of the transaction | Greater than 0, at most 2 decimal places |
 | currency | string | Yes | Currency code | `USD` only for v1 |
-| category | enum | Yes | What kind of transaction it is | Must be in the category list and match `type` |
+| category | enum | Yes | What kind of transaction it is | Must be in the category list and match `type`; refunds use a revenue category |
 | description | string | No | Short note | Up to 255 characters |
 | counterparty | string | No | Customer (revenue) or vendor (expense) | Up to 100 characters |
 | payment_method | enum | No | How it was paid | `card`, `bank_transfer`, `cash`, `check`, `other` |
@@ -28,12 +28,16 @@ transaction-schema.md
 
 ## 4. Validation Rules
 
-1. Amount is always positive. The `type` field says whether it is money in or out.
-2. Category must belong to the transaction's type (a revenue cannot have category `rent`).
-3. Leading and trailing whitespace is trimmed from all text fields.
-4. Empty optional fields are treated as null.
-5. Files with missing required columns are rejected.
-6. Files with unknown columns are rejected.
+1. Amount is always positive. The `type` field identifies revenue,
+   expenses, or refunds.
+2. Revenue and refund transactions must use a revenue category. Expense
+   transactions must use an expense category.
+3. A refund reduces revenue in the month of the refund's
+   `transaction_date`.
+4. Leading and trailing whitespace is trimmed from all text fields.
+5. Empty optional fields are treated as null.
+6. Files with missing required columns are rejected.
+7. Files with unknown columns are rejected.
 
 ## 5. Duplicate Definition
 
