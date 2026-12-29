@@ -1,6 +1,6 @@
 # Contribution & Workflow Guidelines
 
-Welcome to the project! Because this repository is **public**, potential employers may review your code, commit history, and issue discussions. Please follow these guidelines to keep our workflow organized and professional.
+Thank you for your contributions to the project! Because this repository is **public**, potential employers may review your code, commit history, and issue discussions. Please follow these guidelines to keep our workflow organized and professional.
 
 ## 📋 Picking & Managing Issues
 
